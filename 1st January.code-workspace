@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../1st January"
+		},
+		{
+			"path": "../2nd jan"
+		},
+		{
+			"path": "../14 jan"
+		},
+		{
+			"path": "../19th February"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../cli"
+		},
+		{
+			"path": "../extensions"
+		}
+	]
+}
